@@ -1,12 +1,13 @@
 ## Armin Jöllenbeck
 
 Email: armin@joellenbeck.net
+
 Homepage: https://joellenbeck.net
 
 Software Engineer:
-  * since 2001
-  * mainly in Finance and Insurance
-  * available for hire
+  * Since 2001
+  * Mainly in Finance and Insurance
+  * Available for hire
 
 Programming languages:
   * C
@@ -28,6 +29,6 @@ Basic experience with:
 
 Acadamic Background:
   * Mathematician
-  * Dr. rer. nat, Christian-Albrechts-Universität zu Kiel 1997
-  * see on [The Mathematics Genealogy Project](https://mathgenealogy.org/id.php?id=27404)
-  * [Mathematical Papers](https://joellenbeck.net/papers)
+  * Dr. rer. nat., Christian-Albrechts-Universität zu Kiel, 1997
+  * See on [The Mathematics Genealogy Project](https://mathgenealogy.org/id.php?id=27404)
+  * [Publications](https://joellenbeck.net/papers)
