@@ -31,4 +31,4 @@ Acadamic Background:
   * Mathematician
   * Dr. rer. nat., Christian-Albrechts-Universität zu Kiel, 1997
   * See on [The Mathematics Genealogy Project](https://mathgenealogy.org/id.php?id=27404)
-  * [Publications](https://joellenbeck.net/papers)
+  * [Mathematical Papers](https://joellenbeck.net/papers)
